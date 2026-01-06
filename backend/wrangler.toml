@@ -1,0 +1,8 @@
+name = "noise-app-worker"
+main = "src/index.ts"
+compatibility_date = "2023-10-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "noise-app-db"
+database_id = "REPLACE_WITH_REAL_ID"

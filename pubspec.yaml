@@ -1,0 +1,52 @@
+name: noise_meter_app
+description: A local-first noise monitoring MVP.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Core
+  flutter_riverpod: ^2.4.9
+  go_router: ^12.1.0
+  shared_preferences: ^2.2.2
+  intl: ^0.19.0
+
+  # Audio
+  audio_streamer: ^4.0.0 # Or compatible stream package
+  permission_handler: ^11.1.0
+
+  # Database
+  drift: ^2.14.1
+  sqlite3_flutter_libs: ^0.5.18
+  path_provider: ^2.1.1
+  path: ^1.8.3
+
+  # UI/Charts
+  fl_chart: ^0.65.0
+  google_fonts: ^6.1.0
+  cupertino_icons: ^1.0.2
+
+  # Background
+  flutter_background_service: ^5.0.0
+  flutter_local_notifications: ^16.3.0
+
+  # Network
+  dio: ^5.4.0
+
+  # Monetization
+  revenuecat_purchases_ui: ^7.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  drift_dev: ^2.14.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
